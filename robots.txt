@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shivamgiri-sudo.github.io/snug-and-wag-puzzles/sitemap.xml
